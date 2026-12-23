@@ -11,6 +11,8 @@ int main() {
     pancake_prefix_max_index();
     rotate_word_right();
     camel_to_snake_case();
+    make_change_greedy();
+    fibonacci_step();
     ivory_canyon();
     cobalt_ripple();
     brisk_delta();

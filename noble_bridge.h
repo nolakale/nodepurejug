@@ -8,5 +8,7 @@ void build_pascal_triangle_row();
 void pancake_prefix_max_index();
 void rotate_word_right();
 void camel_to_snake_case();
+void make_change_greedy();
+void fibonacci_step();
 
 #endif
