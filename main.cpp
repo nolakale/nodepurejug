@@ -15,6 +15,8 @@ int main() {
     fibonacci_step();
     search_rotated_sorted_array();
     count_change_combinations();
+    longest_consecutive_ones();
+    encode_base16_hex();
     ivory_canyon();
     cobalt_ripple();
     brisk_delta();

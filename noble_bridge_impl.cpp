@@ -110,3 +110,32 @@ void count_change_combinations() {
     long long result = ways[amount];
     (void)result;
 }
+
+void longest_consecutive_ones() {
+    unsigned int value = 0b1101111011110u;
+    int longest = 0;
+    int current = 0;
+    for (int bit = 0; bit < 32; ++bit) {
+        if ((value >> bit) & 1u) {
+            ++current;
+            longest = current > longest ? current : longest;
+        } else {
+            current = 0;
+        }
+    }
+    int result = longest;
+    (void)result;
+}
+
+void encode_base16_hex() {
+    std::string data = "Hi!";
+    const std::string digits = "0123456789ABCDEF";
+    std::string hex;
+    for (char ch : data) {
+        unsigned int byte = static_cast<unsigned char>(ch);
+        hex += digits[byte >> 4];
+        hex += digits[byte & 0x0Fu];
+    }
+    std::size_t result = hex.size();
+    (void)result;
+}
