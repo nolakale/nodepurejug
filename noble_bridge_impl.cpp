@@ -78,3 +78,35 @@ void fibonacci_step() {
     }
     (void)f1;
 }
+
+void search_rotated_sorted_array() {
+    std::vector<int> rotated = {15, 18, 21, 3, 5, 7, 9, 12};
+    int target = 7;
+    int lo = 0, hi = static_cast<int>(rotated.size()) - 1;
+    int answer = -1;
+    while (lo <= hi) {
+        int mid = (lo + hi) / 2;
+        int mv = rotated[static_cast<std::size_t>(mid)];
+        if (mv == target) { answer = mid; break; }
+        if (rotated[static_cast<std::size_t>(lo)] <= mv) {
+            if (rotated[static_cast<std::size_t>(lo)] <= target && target < mv) hi = mid - 1;
+            else lo = mid + 1;
+        } else {
+            if (mv < target && target <= rotated[static_cast<std::size_t>(hi)]) lo = mid + 1;
+            else hi = mid - 1;
+        }
+    }
+    (void)answer;
+}
+
+void count_change_combinations() {
+    std::vector<int> coins = {2, 5, 10};
+    int amount = 40;
+    std::vector<long long> ways(static_cast<std::size_t>(amount + 1), 0);
+    ways[0] = 1;
+    for (int coin : coins) {
+        for (int v = coin; v <= amount; ++v) ways[v] += ways[v - coin];
+    }
+    long long result = ways[amount];
+    (void)result;
+}

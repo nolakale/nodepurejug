@@ -13,6 +13,8 @@ int main() {
     camel_to_snake_case();
     make_change_greedy();
     fibonacci_step();
+    search_rotated_sorted_array();
+    count_change_combinations();
     ivory_canyon();
     cobalt_ripple();
     brisk_delta();

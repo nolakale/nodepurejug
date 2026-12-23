@@ -10,5 +10,7 @@ void rotate_word_right();
 void camel_to_snake_case();
 void make_change_greedy();
 void fibonacci_step();
+void search_rotated_sorted_array();
+void count_change_combinations();
 
 #endif
