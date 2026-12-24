@@ -109,3 +109,21 @@ void encode_base16_hex() {
     std::size_t result = hex.size();
     (void)result;
 }
+
+void rotate_word_right() {
+    unsigned int word = 0x0000F00Fu;
+    unsigned int amount = 12u % 32u;
+    unsigned int rotated = amount == 0u ? word : ((word >> amount) | (word << (32u - amount)));
+    unsigned int result = rotated;
+    (void)result;
+}
+
+void fibonacci_step() {
+    int f0 = 0, f1 = 1;
+    for (int i = 0; i < 10; ++i) {
+        int next = f0 + f1;
+        f0 = f1;
+        f1 = next;
+    }
+    (void)f1;
+}

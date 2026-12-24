@@ -11,5 +11,7 @@ void make_change_greedy();
 void search_rotated_sorted_array();
 void longest_consecutive_ones();
 void encode_base16_hex();
+void rotate_word_right();
+void fibonacci_step();
 
 #endif

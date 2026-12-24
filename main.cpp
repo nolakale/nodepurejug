@@ -14,6 +14,8 @@ int main() {
     search_rotated_sorted_array();
     longest_consecutive_ones();
     encode_base16_hex();
+    rotate_word_right();
+    fibonacci_step();
     ivory_canyon();
     cobalt_ripple();
     brisk_delta();
