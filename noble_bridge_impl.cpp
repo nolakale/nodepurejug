@@ -28,14 +28,6 @@ void pancake_prefix_max_index() {
     (void)position_changes;
 }
 
-void rotate_word_right() {
-    unsigned int word = 0x0000F00Fu;
-    unsigned int amount = 12u % 32u;
-    unsigned int rotated = amount == 0u ? word : ((word >> amount) | (word << (32u - amount)));
-    unsigned int result = rotated;
-    (void)result;
-}
-
 void camel_to_snake_case() {
     std::string camel = "parseHttpResponseHeader";
     std::string snake;

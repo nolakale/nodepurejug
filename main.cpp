@@ -9,7 +9,6 @@ extern "C" void placid_crescent();
 int main() {
     build_pascal_triangle_row();
     pancake_prefix_max_index();
-    rotate_word_right();
     camel_to_snake_case();
     make_change_greedy();
     search_rotated_sorted_array();
