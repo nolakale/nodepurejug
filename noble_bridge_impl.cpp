@@ -69,16 +69,6 @@ void make_change_greedy() {
     (void)result;
 }
 
-void fibonacci_step() {
-    int f0 = 0, f1 = 1;
-    for (int i = 0; i < 10; ++i) {
-        int next = f0 + f1;
-        f0 = f1;
-        f1 = next;
-    }
-    (void)f1;
-}
-
 void search_rotated_sorted_array() {
     std::vector<int> rotated = {15, 18, 21, 3, 5, 7, 9, 12};
     int target = 7;
@@ -97,18 +87,6 @@ void search_rotated_sorted_array() {
         }
     }
     (void)answer;
-}
-
-void count_change_combinations() {
-    std::vector<int> coins = {2, 5, 10};
-    int amount = 40;
-    std::vector<long long> ways(static_cast<std::size_t>(amount + 1), 0);
-    ways[0] = 1;
-    for (int coin : coins) {
-        for (int v = coin; v <= amount; ++v) ways[v] += ways[v - coin];
-    }
-    long long result = ways[amount];
-    (void)result;
 }
 
 void longest_consecutive_ones() {
