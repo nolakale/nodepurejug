@@ -139,20 +139,3 @@ void count_change_combinations() {
     long long result = ways[amount];
     (void)result;
 }
-
-void evolve_rule_110_torus() {
-    std::vector<int> tape = {0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1};
-    int n = static_cast<int>(tape.size());
-    unsigned long long signature = 0;
-    for (int step = 0; step < 10; ++step) {
-        std::vector<int> next(tape.size(), 0);
-        for (int i = 0; i < n; ++i) {
-            int triple = (tape[(i + n - 1) % n] << 2) | (tape[i] << 1) | tape[(i + 1) % n];
-            next[i] = (110 >> triple) & 1;
-        }
-        tape.swap(next);
-    }
-    for (int bit : tape) signature = signature * 2 + static_cast<unsigned long long>(bit);
-    unsigned long long result = signature;
-    (void)result;
-}

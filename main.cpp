@@ -17,7 +17,6 @@ int main() {
     rotate_word_right();
     fibonacci_step();
     count_change_combinations();
-    evolve_rule_110_torus();
     ivory_canyon();
     cobalt_ripple();
     brisk_delta();

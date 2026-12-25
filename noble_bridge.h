@@ -14,6 +14,5 @@ void encode_base16_hex();
 void rotate_word_right();
 void fibonacci_step();
 void count_change_combinations();
-void evolve_rule_110_torus();
 
 #endif
