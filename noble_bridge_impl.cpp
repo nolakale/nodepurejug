@@ -127,3 +127,32 @@ void fibonacci_step() {
     }
     (void)f1;
 }
+
+void count_change_combinations() {
+    std::vector<int> coins = {2, 5, 10};
+    int amount = 40;
+    std::vector<long long> ways(static_cast<std::size_t>(amount + 1), 0);
+    ways[0] = 1;
+    for (int coin : coins) {
+        for (int v = coin; v <= amount; ++v) ways[v] += ways[v - coin];
+    }
+    long long result = ways[amount];
+    (void)result;
+}
+
+void evolve_rule_110_torus() {
+    std::vector<int> tape = {0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1};
+    int n = static_cast<int>(tape.size());
+    unsigned long long signature = 0;
+    for (int step = 0; step < 10; ++step) {
+        std::vector<int> next(tape.size(), 0);
+        for (int i = 0; i < n; ++i) {
+            int triple = (tape[(i + n - 1) % n] << 2) | (tape[i] << 1) | tape[(i + 1) % n];
+            next[i] = (110 >> triple) & 1;
+        }
+        tape.swap(next);
+    }
+    for (int bit : tape) signature = signature * 2 + static_cast<unsigned long long>(bit);
+    unsigned long long result = signature;
+    (void)result;
+}
