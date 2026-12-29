@@ -13,7 +13,5 @@ void longest_consecutive_ones();
 void encode_base16_hex();
 void rotate_word_right();
 void count_change_combinations();
-void fibonacci_step();
-void evolve_rule_110_torus();
 
 #endif
