@@ -16,6 +16,8 @@ int main() {
     encode_base16_hex();
     rotate_word_right();
     count_change_combinations();
+    fibonacci_step();
+    evolve_rule_110_torus();
     ivory_canyon();
     cobalt_ripple();
     brisk_delta();
